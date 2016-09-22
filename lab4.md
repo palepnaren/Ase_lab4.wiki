@@ -6,3 +6,7 @@ Here are the screen shorts of wireframes:
 
 ![api-view](https://github.com/palepnaren/Ase_lab4/blob/master/Documentation/wireframe-api.png)
 
+Now lets see some the application screen shorts:
+
+
+
